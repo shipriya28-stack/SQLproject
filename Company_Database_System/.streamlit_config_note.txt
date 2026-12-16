@@ -1,0 +1,1 @@
+Purple theme is styled in app.py. Streamlit runs on localhost by default.
